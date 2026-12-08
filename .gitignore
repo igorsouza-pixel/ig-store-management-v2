@@ -1,0 +1,20 @@
+# Arquivos compilados
+*.class
+bin/
+out/
+target/
+
+# Dados locais do sistema
+dados/
+*.dat
+*.tmp
+
+# Configuracoes da IDE
+.vscode/
+.idea/
+.settings/
+.classpath
+.project
+
+# Arquivos de log
+*.log
